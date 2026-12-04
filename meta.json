@@ -1,0 +1,36 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "total": 14134,
+  "brands": {
+    "SW": 1526,
+    "BM": 4099,
+    "Behr": 4657,
+    "PPG": 2088,
+    "Valspar": 1764
+  },
+  "schema": [
+    "code",
+    "name",
+    "hex",
+    "lrv",
+    "family",
+    "lrv_source",
+    "hex_source",
+    "status"
+  ],
+  "files": {
+    "SW": "sw.json",
+    "BM": "bm.json",
+    "Behr": "behr.json",
+    "PPG": "ppg.json",
+    "Valspar": "valspar.json"
+  },
+  "provenance": {
+    "SW": "hex_source=official (sherwin-williams.json 8/8 exact match vs sherwin-williams.com); lrv_source=estimated (CIE Y, MAE ~0.3) except verified official subset",
+    "BM": "hex_source=official (benjamin-moore-wesbos.json official API dump, 8/8 exact match vs benjaminmoore.com, 19 pure wood stains excluded); lrv_source=estimated (MAE ~0.8) except verified official subset",
+    "PPG": "hex_source=official (ppg.json 8/8 exact match vs PPG); lrv_source=estimated (MAE ~0.9) except verified official subset",
+    "Behr": "hex_source=visual (legacy colornerd dump: neutrals deltaE ~0.6-2.5, saturated reds/pinks deltaE ~8-15 vs current behr.com; PR-W15 verified official); 43 duplicate codes deduplicated",
+    "Valspar": "hex_source=visual (legacy colornerd dump: exact names/codes, RGB deltaE ~1-3 vs current valspar.com, darks up to ~6.9); lrv_source=estimated (MAE ~1.9)"
+  }
+}
